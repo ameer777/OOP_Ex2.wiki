@@ -37,6 +37,10 @@ Pokemon Seth ), Then repeat the same iteration to direct the agent on which
  route to go and which Pokemon to eat now so that we also keep every small
  (smallest) amount of movement.
 
+# path
+Decides which Pokemon the agent should eat through the shortestpath 
+function (DWGraph_Algo) which passes it in the shortest way.
+
 # Ex2 class
 although its mainly a utility class to launch the game, in the initialization of the game, the class searches where to place the agents far apart and right next to a Pokémon to reduce movement distance.
 
