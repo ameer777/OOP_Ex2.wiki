@@ -9,4 +9,4 @@ while making minimal movements (which are represented
  as calls to the games server). the project is also utilizing GUI to present the game
  to the user, in addition to printing the result in the command line
  if the user runs the application on it.
-#Ex2 Structure
+# Ex2 Structure
