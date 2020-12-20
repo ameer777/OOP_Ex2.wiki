@@ -9,4 +9,21 @@ while making minimal movements (which are represented
  as calls to the games server). the project is also utilizing GUI to present the game
  to the user, in addition to printing the result in the command line
  if the user runs the application on it.
+
 # Ex2 Structure
+the application is made of a collection of pre build libraries, 
+which are responsible of connecting the game to it's server and uploading 
+the users scores. in addition the the libraries also provide frameworks for 
+many of the GUI elements the game components of agents and Pokémon 
+objects. in addition the rest of the code is responsible for the algorithm and 
+is the objective of the project.
+
+# Algorithmic
+# Agents
+Each agent is at the beginning of the game on the side of a Pokemon so that
+ he can eat a Pokemon on his first move, thus raising a final score (saving moves).
+Each agent uses the shortest path algorithm to find the shortest path to
+ the Pokemon: Each agent searches for the Pokemon that wants to eat through
+ the shortest path function, and so goes to eat the Pokemon
+ with the shortest (closest) path, thus saving moves.
+Each agent is an object in itself.
