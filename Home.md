@@ -27,3 +27,41 @@ Each agent uses the shortest path algorithm to find the shortest path to
  the shortest path function, and so goes to eat the Pokemon
  with the shortest (closest) path, thus saving moves.
 Each agent is an object in itself.
+
+# moveAgants
+Go through the agents and send each agent of the shortestpath function
+ that returns the shortest and most worthwhile route (returns the route as a list),
+ then the agent starts moving step by step through the list until he reaches the
+ Pokemon destination (reaching the Pokemon destination means he ate the 
+Pokemon Seth ), Then repeat the same iteration to direct the agent on which
+ route to go and which Pokemon to eat now so that we also keep every small
+ (smallest) amount of movement.
+
+# Ex2 class
+although its mainly a utility class to launch the game, in the initialization of the game, the class searches where to place the agents far apart and right next to a Pokémon to reduce movement distance.
+
+with the current algorithms the score of the game are:
+* level 0: moves 298 / grade 162
+* level 1 :moves 594 / grade 585
+* level 2: moves 297 / grade 274
+* level 3: moves 594 / grade 600
+* level 4: moves 297 / grade 323
+* level 5: moves 595 / grade 721
+* level 6: moves 298 / grade 79
+* level 7: moves 595 / grade 387
+* level 8: moves 297 / grade 85
+* level 9: moves 595 / grade 510
+* level 10: moves 297 / grade 159
+* level 11: moves 590 / grade 2008
+* level 12: moves 298 / grade 79
+* level 13: moves 594 / grade 327
+* level 14: moves 297 / grade 120
+* level 15: moves 594 / grade 400
+* level 16: moves 297 / grade 302
+* level 17: moves 591 / grade 860
+* level 18: moves 298 / grade 40
+* level 19: moves 594 / grade 230
+* level 20: moves 297 / grade 200
+* level 21: moves 592 / grade 200
+* level 22: moves 296 / grade 250
+* level 23: moves 590 / grade 601
