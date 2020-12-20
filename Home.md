@@ -162,4 +162,6 @@ game's window. this way graph is not a static image on the game's UI.
 # Libs
 the libraries provided to communicate with game server.
 
-
+# Links
+[BFS algorithm](https://en.wikipedia.org/wiki/Breadth-first_search)
+[Dijkstra algorithm](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)
